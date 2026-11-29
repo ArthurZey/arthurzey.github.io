@@ -1,7 +1,7 @@
 ---
 title: Paleo Pumpkin Pie
 date: 2026-11-29
-last_modified_at: 2026-11-29
+last_modified_at: "2026-11-29"
 description: Maple-sweetened pumpkin custard in a grain-free almond and coconut flour crust
 tags:
 - recipe
@@ -12,6 +12,8 @@ tags:
 
 * TOC
 {:toc}
+
+{% include image.html albums="SingleImage :: https://lh3.googleusercontent.com/pw/AP1GczMZYY6cIb0zHvwoe5cTJgF0qo2iv9ZPFOwtEkejw8KEEzSRyccI7aQLPjw_kZ6_yHT0CMA5n6KigEq_KJpEgSC8YPriinTRyMvqQjWdhTX33jYAcH28RNyW1AMmMQoahJdQToHZH13DUl7cxXpvYdasHA=w2630-h1972-s-no-gm?authuser=0 :: 2026-11-25 Completed pumpkin pie from Thanksgiving 2026" %}
 
 ## Equipment
 
