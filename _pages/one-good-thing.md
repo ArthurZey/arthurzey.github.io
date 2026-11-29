@@ -9,6 +9,9 @@ tags:
 sitemap: false
 ---
 
+## 2026-11-28
+Hosted a 1FROG Thanksgiving potluck!
+
 ## 2026-11-27
 Hosted an absolutely phenomenal Thanksgiving/Friendsgiving!
 
