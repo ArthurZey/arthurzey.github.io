@@ -9,6 +9,9 @@ tags:
 sitemap: false
 ---
 
+## 2026-12-02
+Made it to LA with Dax and Chase.
+
 ## 2026-12-01
 Was speedier about packing for my upcoming trip than usual.
 
