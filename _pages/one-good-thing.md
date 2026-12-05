@@ -1,13 +1,16 @@
 ---
 title: One Good Thing
 date: "2021-12-05"
-last_modified_at: "2026-12-04"
+last_modified_at: "2026-12-05"
 description: "Accomplishments, happenings, etc, this is probably a good way to cultivate gratitude and a value orientation."
 tags:
   - happenings
   - draft
 sitemap: false
 ---
+
+## 2026-12-04
+Had a wonderful time with friends and family who came to Casa Matula for a little reunion and Dax's 11-month birthday.
 
 ## 2026-12-03
 Went on a nice hike in Topanga Canyon State Park with Chase and Dax.
