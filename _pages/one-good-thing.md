@@ -1,13 +1,16 @@
 ---
 title: One Good Thing
 date: "2021-12-05"
-last_modified_at: "2026-12-11"
+last_modified_at: "2026-12-12"
 description: "Accomplishments, happenings, etc, this is probably a good way to cultivate gratitude and a value orientation."
 tags:
   - happenings
   - draft
 sitemap: false
 ---
+
+## 2026-12-11
+Had a very enjoyable dinner with Dan Hackney.
 
 ## 2026-12-10
 Had a wonderful morning with Brit, Honor, and Jared.
