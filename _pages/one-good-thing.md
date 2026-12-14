@@ -9,6 +9,9 @@ tags:
 sitemap: false
 ---
 
+## 2026-12-12
+Had a wonderful breakfast with Cody, Allison, and Lucian at Mel's Drive-in, then flew home with Dax, which was not as challenging as I worried it would be (and all the Southwest Airlines staff were very nice and accommodating).
+
 ## 2026-12-11
 Had a very enjoyable dinner with Dan Hackney.
 
