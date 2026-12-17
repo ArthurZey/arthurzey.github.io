@@ -1,13 +1,16 @@
 ---
 title: One Good Thing
 date: "2021-12-05"
-last_modified_at: "2026-12-15"
+last_modified_at: "2026-12-16"
 description: "Accomplishments, happenings, etc, this is probably a good way to cultivate gratitude and a value orientation."
 tags:
   - happenings
   - draft
 sitemap: false
 ---
+
+## 2026-12-15
+Managed to get three sleep study appointments done, despite feeling awful. Thankfully, Chase was able to watch Dax at home.
 
 ## 2026-12-14
 Managed to finished 2027 Open Enrollment.
