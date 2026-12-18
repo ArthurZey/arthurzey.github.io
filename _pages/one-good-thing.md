@@ -1,13 +1,16 @@
 ---
 title: One Good Thing
 date: "2021-12-05"
-last_modified_at: "2026-12-17"
+last_modified_at: "2026-12-18"
 description: "Accomplishments, happenings, etc, this is probably a good way to cultivate gratitude and a value orientation."
 tags:
   - happenings
   - draft
 sitemap: false
 ---
+
+## 2026-12-17
+Had a good call with Nick and made progress with Dr Heacock about my sleep apnea.
 
 ## 2026-12-16
 Had a good final appointment with Dr Menachof.
