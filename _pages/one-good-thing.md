@@ -9,6 +9,9 @@ tags:
 sitemap: false
 ---
 
+## 2026-12-19
+Great OLI inaugural podcast recording with Nick, Eric, Ray, and Alex!
+
 ## 2026-12-18
 Finally got a bare-bones implementation of my Virtual Workforce running.
 
