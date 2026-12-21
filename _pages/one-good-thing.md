@@ -1,13 +1,16 @@
 ---
 title: One Good Thing
 date: "2021-12-05"
-last_modified_at: "2026-12-19"
+last_modified_at: "2026-12-21"
 description: "Accomplishments, happenings, etc, this is probably a good way to cultivate gratitude and a value orientation."
 tags:
   - happenings
   - draft
 sitemap: false
 ---
+
+## 2026-12-20
+Caught up on a few tasks I'd been putting off, including publishing [the update on Murrby](/blog/2026-11-18/murrby/#2026-11-23-update).
 
 ## 2026-12-19
 Great OLI inaugural podcast recording with Nick, Eric, Ray, and Alex!
