@@ -1,13 +1,16 @@
 ---
 title: One Good Thing
 date: "2021-12-05"
-last_modified_at: "2026-12-23"
+last_modified_at: "2026-12-24"
 description: "Accomplishments, happenings, etc, this is probably a good way to cultivate gratitude and a value orientation."
 tags:
   - happenings
   - draft
 sitemap: false
 ---
+
+## 2026-12-23
+Had a surprise lunch at Wild Pastures Burger Company with Chase and Dax on our drive up to Wyoming and then got settled in at his mom's.
 
 ## 2026-12-22
 Managed to pack for our Wyoming trip earlier in the day and got to bed at a reasonable hour.
