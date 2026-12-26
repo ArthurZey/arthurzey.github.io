@@ -1,13 +1,16 @@
 ---
 title: One Good Thing
 date: "2021-12-05"
-last_modified_at: "2026-12-25"
+last_modified_at: "2026-12-26"
 description: "Accomplishments, happenings, etc, this is probably a good way to cultivate gratitude and a value orientation."
 tags:
   - happenings
   - draft
 sitemap: false
 ---
+
+## 2026-12-25
+Dax's first Christmas!
 
 ## 2026-12-24
 Chase, Dax, and I had a lovely Christmas Eve dinner with Lisa, Max, and Monse.
