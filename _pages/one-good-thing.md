@@ -1,13 +1,16 @@
 ---
 title: One Good Thing
 date: "2021-12-05"
-last_modified_at: "2026-12-30"
+last_modified_at: "2026-12-31"
 description: "Accomplishments, happenings, etc, this is probably a good way to cultivate gratitude and a value orientation."
 tags:
   - happenings
   - draft
 sitemap: false
 ---
+
+## 2026-12-30
+Finished applying to the rest of the benefits we're entitled to.
 
 ## 2026-12-29
 Managed to finish Dax's health plan renewal.
